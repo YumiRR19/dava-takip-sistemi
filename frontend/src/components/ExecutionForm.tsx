@@ -405,6 +405,7 @@ export default function ExecutionForm() {
                     <SelectItem value="Feragat">Feragat</SelectItem>
                     <SelectItem value="Vazgeçme">Vazgeçme</SelectItem>
                     <SelectItem value="İptal">İptal</SelectItem>
+                    <SelectItem value="Temlik">Temlik</SelectItem>
                   </SelectContent>
                 </Select>
               </div>
